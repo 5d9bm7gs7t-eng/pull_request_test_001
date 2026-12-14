@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pull_request_test_001</title>
+    <meta
+      name="description"
+      content="Imported GitHub repository DevStudyAccount/pull_request_test_001."
+    />
+    <meta property="og:title" content="pull_request_test_001" />
+    <meta
+      property="og:description"
+      content="Imported GitHub repository DevStudyAccount/pull_request_test_001."
+    />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        margin: 0;
+        padding: 3rem 1.5rem;
+        line-height: 1.6;
+        color: #111827;
+        background: #ffffff;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+      }
+      pre {
+        background: #f3f4f6;
+        padding: 1rem;
+        border-radius: 0.375rem;
+        overflow-x: auto;
+      }
+      .note {
+        color: #4b5563;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>pull_request_test_001</h1>
+      <p class="note">
+        Imported from <code>DevStudyAccount/pull_request_test_001</code>. The
+        source repository contains only <code>README.md</code>.
+      </p>
+      <pre id="readme"># pull_request_test_001</pre>
+    </main>
+    <script>
+      fetch('/api/readme')
+        .then((res) => (res.ok ? res.text() : Promise.reject()))
+        .then((text) => {
+          document.getElementById('readme').textContent = text;
+        })
+        .catch(() => {});
+    </script>
+  </body>
+</html>
